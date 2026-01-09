@@ -1,0 +1,7 @@
+{
+  "name": "RouteSync Rider",
+  "description": "A ride-sharing application for the Saudi market with localized authentication and theming.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
